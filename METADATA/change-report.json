@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "inetutils",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.6-2",
+        "old": "2.6-2"
+      },
+      "name": {
+        "changed": false,
+        "new": "inetutils",
+        "old": "inetutils"
+      },
+      "release": {
+        "changed": false,
+        "new": "2",
+        "old": "2"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.6",
+        "old": "2.6"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "ccba9f74.patch",
+        "fd702c02.patch",
+        "inetutils-2.6.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "ea5f80c7247a45aa69e745a9e2f5c8e292dff9ca5f9fa393006392239a495bb0",
+      "exists_in_core": true,
+      "new_sha256": "ea5f80c7247a45aa69e745a9e2f5c8e292dff9ca5f9fa393006392239a495bb0",
+      "old_lock_sha256": "ea5f80c7247a45aa69e745a9e2f5c8e292dff9ca5f9fa393006392239a495bb0"
+    },
+    "spec_file": "inetutils.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "inetutils",
+  "run_id": "20260427T175349Z"
+}

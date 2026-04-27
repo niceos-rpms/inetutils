@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 2,
+    "sources": 1,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "inetutils-2.6.tar.xz",
+      "gost12": "b2d8576a85dba32facf674c4bc7a9142aee12a749b5e4d9eb32fbdd27f783d98",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "inetutils-2.6.tar.xz",
+      "remote_url": "https://ftp.gnu.org/gnu/inetutils/inetutils-2.6.tar.xz",
+      "sha256": "68bedbfeaf73f7d86be2a7d99bcfbd4093d829f52770893919ae174c0b2357ca",
+      "size": 1764528,
+      "token": "https://ftp.gnu.org/gnu/inetutils/inetutils-2.6.tar.xz",
+      "wanted": "inetutils-2.6.tar.xz"
+    },
+    {
+      "dst_name": "fd702c02.patch",
+      "gost12": "28ede8e352ec1339849f03eb38d8574e56e068f3334f9ed89284473b4f474511",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "fd702c02.patch",
+      "remote_url": null,
+      "sha256": "f20f916d5466e0b71b67a3069b76b322de7082a7edb6a26384ea90f530c73887",
+      "size": 1167,
+      "token": "fd702c02.patch",
+      "wanted": "fd702c02.patch"
+    },
+    {
+      "dst_name": "ccba9f74.patch",
+      "gost12": "2c6bf8475b066d82eb70f4ffa917be6ffbdd434a9d2d9e38630bf2635403321c",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "ccba9f74.patch",
+      "remote_url": null,
+      "sha256": "5470bffb445e1f393b623a86e91bb81d05a82e05834a7b418df7039129bcf762",
+      "size": 2452,
+      "token": "ccba9f74.patch",
+      "wanted": "ccba9f74.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "inetutils",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.6-2",
+    "name": "inetutils",
+    "release": "2",
+    "version": "2.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "inetutils.spec",
+    "gost12": "7b90fc5425fb66634e846122fb7517c3602d18d92ff8d741d69df6f3242d790c",
+    "preprocessed_sha256": "61bf8305e7b36ee4539f3b56bb5608deda6ae1198202d389456e06aab36fe389",
+    "sha256": "ea5f80c7247a45aa69e745a9e2f5c8e292dff9ca5f9fa393006392239a495bb0"
+  }
+}

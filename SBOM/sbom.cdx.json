@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://ftp.gnu.org/gnu/inetutils"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "inetutils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "inetutils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.6-2"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ea5f80c7247a45aa69e745a9e2f5c8e292dff9ca5f9fa393006392239a495bb0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1d0aa746af8e049432bdb9aca03f87ae490feaa5e10313448dbc81143536c0b9"
+        }
+      ],
+      "purl": "pkg:rpm/inetutils@2.6-2",
+      "type": "library",
+      "version": "2.6-2"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "68bedbfeaf73f7d86be2a7d99bcfbd4093d829f52770893919ae174c0b2357ca"
+        }
+      ],
+      "name": "inetutils-2.6.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/inetutils/inetutils-2.6.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "inetutils-2.6.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f20f916d5466e0b71b67a3069b76b322de7082a7edb6a26384ea90f530c73887"
+        }
+      ],
+      "name": "fd702c02.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "fd702c02.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fd702c02.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5470bffb445e1f393b623a86e91bb81d05a82e05834a7b418df7039129bcf762"
+        }
+      ],
+      "name": "ccba9f74.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "ccba9f74.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ccba9f74.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://ftp.gnu.org/gnu/inetutils"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "inetutils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "inetutils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.6-2"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ea5f80c7247a45aa69e745a9e2f5c8e292dff9ca5f9fa393006392239a495bb0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1d0aa746af8e049432bdb9aca03f87ae490feaa5e10313448dbc81143536c0b9"
+        }
+      ],
+      "purl": "pkg:rpm/inetutils@2.6-2",
+      "type": "library",
+      "version": "2.6-2"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
